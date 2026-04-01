@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #fdf5e6;
+    font-family: 'Malgun Gothic', sans-serif;
+    overflow: hidden;
+}
+
+#ui-panel {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #5d4037;
+    font-weight: bold;
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#game-container {
+    position: relative;
+    width: 90vw;
+    max-width: 800px;
+    height: 60vh;
+    border: 8px solid #8b4513;
+    border-radius: 20px;
+    background-color: #fffaf0;
+    background-image: radial-gradient(#ece0d1 1px, transparent 1px);
+    background-size: 20px 20px;
+    cursor: crosshair;
+    overflow: hidden;
+}
+
+.bread {
+    position: absolute;
+    font-size: 50px;
+    user-select: none;
+    cursor: pointer;
+    animation: popIn 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+#start-btn {
+    padding: 12px 30px;
+    font-size: 22px;
+    background-color: #d2691e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background 0.2s;
+}
+
+#start-btn:hover {
+    background-color: #a0522d;
+}
